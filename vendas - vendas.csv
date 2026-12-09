@@ -1,0 +1,45 @@
+data,dia_semana,produto,categoria,quantidade,preco_unitario,pagamento
+2026-11-23,Segunda,Hot Dog,Lanche,1,15.00,Pix
+2026-11-23,Segunda,X-Burguer,Lanche,2,22.00,Pix
+2026-11-23,Segunda,Batata Frita,Porção,2,18.00,Pix
+2026-11-23,Segunda,X-Burguer,Lanche,2,22.00,Pix
+2026-11-24,Terça,X-Burguer,Lanche,2,22.00,Pix
+2026-11-24,Terça,Batata Frita,Porção,1,18.00,Cartão
+2026-11-24,Terça,Batata Frita,Porção,1,18.00,Cartão
+2026-11-24,Terça,Hot Dog,Lanche,1,15.00,Pix
+2026-11-24,Terça,Refrigerante,Bebida,1,6.00,Pix
+2026-11-25,Quarta,Batata Frita,Porção,2,18.00,Pix
+2026-11-25,Quarta,Refrigerante,Bebida,1,6.00,Pix
+2026-11-25,Quarta,Batata Frita,Porção,1,18.00,Pix
+2026-11-25,Quarta,Batata Frita,Porção,1,18.00,Cartão
+2026-11-25,Quarta,Batata Frita,Porção,2,18.00,Cartão
+2026-11-26,Quinta,Hot Dog,Lanche,1,15.00,Cartão
+2026-11-26,Quinta,Suco Natural,Bebida,1,9.00,Pix
+2026-11-26,Quinta,Refrigerante,Bebida,3,6.00,Cartão
+2026-11-26,Quinta,X-Burguer,Lanche,1,22.00,Cartão
+2026-11-26,Quinta,Refrigerante,Bebida,3,6.00,Pix
+2026-11-26,Quinta,Batata Frita,Porção,1,18.00,Pix
+2026-11-27,Sexta,Hot Dog,Lanche,1,15.00,Pix
+2026-11-27,Sexta,Batata Frita,Porção,1,18.00,Dinheiro
+2026-11-27,Sexta,X-Burguer,Lanche,2,22.00,Cartão
+2026-11-27,Sexta,Refrigerante,Bebida,1,6.00,Pix
+2026-11-27,Sexta,Hot Dog,Lanche,2,15.00,Cartão
+2026-11-27,Sexta,Hot Dog,Lanche,1,15.00,Dinheiro
+2026-11-27,Sexta,Hot Dog,Lanche,3,15.00,Pix
+2026-11-27,Sexta,Refrigerante,Bebida,1,6.00,Cartão
+2026-11-28,Sábado,Suco Natural,Bebida,2,9.00,Pix
+2026-11-28,Sábado,Hot Dog,Lanche,3,15.00,Pix
+2026-11-28,Sábado,Suco Natural,Bebida,1,9.00,Pix
+2026-11-28,Sábado,X-Burguer,Lanche,1,22.00,Pix
+2026-11-28,Sábado,X-Salada,Lanche,3,24.00,Pix
+2026-11-28,Sábado,Hot Dog,Lanche,2,15.00,Pix
+2026-11-28,Sábado,Hot Dog,Lanche,2,15.00,Pix
+2026-11-28,Sábado,X-Burguer,Lanche,2,22.00,Dinheiro
+2026-11-28,Sábado,X-Salada,Lanche,2,24.00,Dinheiro
+2026-11-29,Domingo,Refrigerante,Bebida,2,6.00,Dinheiro
+2026-11-29,Domingo,X-Burguer,Lanche,1,22.00,Pix
+2026-11-29,Domingo,Refrigerante,Bebida,1,6.00,Cartão
+2026-11-29,Domingo,Batata Frita,Porção,1,18.00,Pix
+2026-11-29,Domingo,X-Burguer,Lanche,2,22.00,Pix
+2026-11-29,Domingo,Batata Frita,Porção,1,18.00,Cartão
+2026-11-29,Domingo,Batata Frita,Porção,2,18.00,Cartão
